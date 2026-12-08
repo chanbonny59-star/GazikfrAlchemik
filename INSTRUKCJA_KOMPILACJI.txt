@@ -1,0 +1,5 @@
+Jak skompilować plugin GazikFrAlchemik do pliku .JAR:
+1. Zainstaluj Java 21 oraz Maven (lub otwórz folder w IntelliJ IDEA).
+2. W folderze z plikiem pom.xml uruchom polecenie: mvn clean package
+3. Gotowy plik GazikFrAlchemik-1.0.0.jar znajdziesz w folderze target/
+4. Wrzuć plik .jar do folderu plugins/ na swoim serwerze Paper/Spigot 1.21+ i zrestartuj serwer.

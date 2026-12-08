@@ -1,0 +1,9 @@
+name: GazikFrAlchemik
+version: 1.0.0
+main: pl.gazikfr.plugin.GazikFrAlchemik
+api-version: '1.21'
+author: GazikFrTool
+commands:
+  alchemik:
+    description: Komenda wygenerowana przez GazikFrTool
+    usage: /alchemik
